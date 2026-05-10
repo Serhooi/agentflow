@@ -22,7 +22,6 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-supabase-anon-key
 SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
 
 # OpenAI Configuration
-NEXT_PUBLIC_OPENAI_API_KEY=your-openai-api-key
 OPENAI_API_KEY=your-openai-api-key
 
 # Stripe Configuration
